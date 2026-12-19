@@ -1,4 +1,4 @@
-## Alok Kumar Yadav — AI-Native & API Platform Product Manager
+## Alok Kumar Yadav - AI-Native & API Platform Product Manager
 
 **10+ years** building enterprise API platforms, fintech/banking integrations, and AI-enabled product workflows.  
 This personal GitHub documents how I design, evaluate, and ship **probabilistic AI products**—focusing on **Spec-Driven Development (SDD), AI Evals, MCP/Agentic architecture, and inference unit economics** rather than toy demos.
