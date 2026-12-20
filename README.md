@@ -25,15 +25,16 @@ flowchart LR
 | **Economics** | Seat-based margin assumptions | P50/P95 token COGS, model cascading & hybrid pricing |
 | **Delivery** | Static PRDs handed over the wall | Versioned specs, OpenAPI contracts & automated HTML UAT |
 
-### Public AI PM Labs (100% Synthetic Data)
+### Public AI PM Labs (100% Synthetic Data · CI-Verified)
 *Every repo documents the user problem, architecture, model decisions, evals, and honest trade-offs.*
 
-| Lab Repository | What It Proves | Status |
-| :--- | :--- | :--- |
-| **`sdd-api-uat-blueprint`** | Spec-Driven Development (`constitution` → `spec` → OpenAPI → Playwright HTML UAT) on a synthetic logistics API | `Building` |
-| **`ai-eval-gate-starter`** | Golden dataset, error taxonomy & CI-gated LLM-as-a-Judge harness for a synthetic refund-triage agent | `Up Next` |
-| **`mcp-agent-boundary-lab`** | Multi-tool MCP sandbox benchmarking tool-selection accuracy, context bloat & human-in-the-loop gates | `Planned` |
-| **`ai-unit-economics-model`** | Interactive P50/P95 token COGS, model-cascading & hybrid vs. outcome pricing simulator | `Planned` |
+| Lab Repository | What It Proves | Live CI Gate |
+| --- | --- | --- |
+| <a href="https://github.com/alokyadav-pm/sdd-api-uat-blueprint"><b>sdd-api-uat-blueprint</b></a> | Spec-Driven Development (`constitution` → `spec` → OpenAPI 3.1 → automated HTML UAT) on a synthetic logistics API | <a href="https://github.com/alokyadav-pm/sdd-api-uat-blueprint/actions/workflows/uat-ci.yml"><img src="https://github.com/alokyadav-pm/sdd-api-uat-blueprint/actions/workflows/uat-ci.yml/badge.svg" alt="UAT CI" /></a> |
+| <a href="https://github.com/alokyadav-pm/ai-eval-gate-starter"><b>ai-eval-gate-starter</b></a> | 12-case golden dataset, failure taxonomy & CI release gate (v1 baseline `58.3%` blocked vs. v2 guardrailed `100%` passing) | <a href="https://github.com/alokyadav-pm/ai-eval-gate-starter/actions/workflows/eval-ci.yml"><img src="https://github.com/alokyadav-pm/ai-eval-gate-starter/actions/workflows/eval-ci.yml/badge.svg" alt="Eval CI" /></a> |
+| <a href="https://github.com/alokyadav-pm/mcp-agent-boundary-lab"><b>mcp-agent-boundary-lab</b></a> | A2A Agent Card, MCP tool-bloat benchmark & 3-tier irreversibility policy gate (`7/7` safety checks passing) | <a href="https://github.com/alokyadav-pm/mcp-agent-boundary-lab/actions/workflows/mcp-gate.yml"><img src="https://github.com/alokyadav-pm/mcp-agent-boundary-lab/actions/workflows/mcp-gate.yml/badge.svg" alt="MCP Gate" /></a> |
+| <a href="https://github.com/alokyadav-pm/ai-unit-economics-model"><b>ai-unit-economics-model</b></a> | P50/P95 token COGS, 80/20 model cascading (\$0.0405 → \$0.0103/task) & hybrid pricing (`70.2%` P95 gross margin) | <a href="https://github.com/alokyadav-pm/ai-unit-economics-model/actions/workflows/economics-ci.yml"><img src="https://github.com/alokyadav-pm/ai-unit-economics-model/actions/workflows/economics-ci.yml/badge.svg" alt="Margin CI" /></a> |
+
 
 ### Core Stack & Protocols
 - **Product & Specs:** Spec-Driven Development (Spec Kit, OpenSpec, BMAD), OpenAPI / Swagger, Mermaid Architecture
